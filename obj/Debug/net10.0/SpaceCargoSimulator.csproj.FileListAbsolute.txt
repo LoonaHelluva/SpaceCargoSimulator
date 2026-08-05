@@ -1,0 +1,14 @@
+/home/loona/Projects/SpaceCargoSimulator/SpaceCargoSimulator/obj/Debug/net10.0/SpaceCargoSimulator.GeneratedMSBuildEditorConfig.editorconfig
+/home/loona/Projects/SpaceCargoSimulator/SpaceCargoSimulator/obj/Debug/net10.0/SpaceCargoSimulator.AssemblyInfoInputs.cache
+/home/loona/Projects/SpaceCargoSimulator/SpaceCargoSimulator/obj/Debug/net10.0/SpaceCargoSimulator.AssemblyInfo.cs
+/home/loona/Projects/SpaceCargoSimulator/SpaceCargoSimulator/obj/Debug/net10.0/SpaceCargoSimulator.csproj.CoreCompileInputs.cache
+/home/loona/Projects/SpaceCargoSimulator/SpaceCargoSimulator/bin/Debug/net10.0/SpaceCargoSimulator
+/home/loona/Projects/SpaceCargoSimulator/SpaceCargoSimulator/bin/Debug/net10.0/SpaceCargoSimulator.deps.json
+/home/loona/Projects/SpaceCargoSimulator/SpaceCargoSimulator/bin/Debug/net10.0/SpaceCargoSimulator.runtimeconfig.json
+/home/loona/Projects/SpaceCargoSimulator/SpaceCargoSimulator/bin/Debug/net10.0/SpaceCargoSimulator.dll
+/home/loona/Projects/SpaceCargoSimulator/SpaceCargoSimulator/bin/Debug/net10.0/SpaceCargoSimulator.pdb
+/home/loona/Projects/SpaceCargoSimulator/SpaceCargoSimulator/obj/Debug/net10.0/SpaceCargoSimulator.dll
+/home/loona/Projects/SpaceCargoSimulator/SpaceCargoSimulator/obj/Debug/net10.0/refint/SpaceCargoSimulator.dll
+/home/loona/Projects/SpaceCargoSimulator/SpaceCargoSimulator/obj/Debug/net10.0/SpaceCargoSimulator.pdb
+/home/loona/Projects/SpaceCargoSimulator/SpaceCargoSimulator/obj/Debug/net10.0/SpaceCargoSimulator.genruntimeconfig.cache
+/home/loona/Projects/SpaceCargoSimulator/SpaceCargoSimulator/obj/Debug/net10.0/ref/SpaceCargoSimulator.dll
