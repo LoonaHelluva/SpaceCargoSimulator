@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Security.AccessControl;
 
 namespace Zephir
 {
@@ -6,8 +7,16 @@ namespace Zephir
     {
         public static void Main(string[] args)
         {
-            Console.Clear();
-            Console.WriteLine("Zephir is running properly, all of the sistems are online");
+
+        }
+
+        public record Resource(string Name, ResourceTypes Type, int Ammount, double cost);
+
+        public enum ResourceTypes
+        {
+            FOOD,
+            MATERIAL,
+            FUEL
         }
     }
 }

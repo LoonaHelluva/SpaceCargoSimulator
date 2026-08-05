@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SpaceCargoSimulator")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+20bcb118cd0a86ec59ff2a74a6985c79a7cca83b")]
 [assembly: System.Reflection.AssemblyProductAttribute("SpaceCargoSimulator")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SpaceCargoSimulator")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
