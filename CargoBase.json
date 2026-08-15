@@ -1,0 +1,19 @@
+{
+  "MaxCapacity": 100,
+  "Items": [
+    {
+      "Id": 285,
+      "Name": "Iron",
+      "Type": 2,
+      "Amount": 10,
+      "Cost": 5
+    },
+    {
+      "Id": 512,
+      "Name": "k",
+      "Type": 0,
+      "Amount": 5,
+      "Cost": 4
+    }
+  ]
+}
